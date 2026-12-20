@@ -2,6 +2,8 @@
 
 A grounded, read-only enterprise IT and Security policy triage agent built and deployed live on **IBM watsonx Orchestrate** (`v1.0.0`, deployed December 21, 2026).
 
+> **Live Demo:** [Try opsflow_policy_agent live on GitHub Pages](https://blackknight087.github.io/opsflow-watsonx-orchestrate/) *(runs on an IBM watsonx Orchestrate trial sandbox; permanent screenshots are archived below).*
+
 The agent retrieves and cross-references internal SOP documents for VPN troubleshooting, RBAC/PAM access governance, ITIL incident severity/SLAs, and secret hygiene—enforcing strict citations, precedence rules, and refusal boundaries against prompt injection and out-of-scope queries.
 
 ## Architecture & Configuration (`v1.0.0`)

@@ -22,6 +22,7 @@
     body.ops-page {
       margin: 0;
       padding: 0;
+      padding-bottom: 110px;
       background: var(--ops-bg);
       color: var(--ops-ink);
       font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -37,7 +38,7 @@
     .ops-wrap {
       max-width: 960px;
       margin: 0 auto;
-      padding: 36px 20px 110px;
+      padding: 36px 20px 0;
     }
 
     .ops-header {
@@ -290,7 +291,7 @@
         font-size: 24px;
       }
       .ops-wrap {
-        padding: 20px 14px 100px;
+        padding: 20px 14px 0;
       }
     }
   </style>
@@ -350,7 +351,7 @@
 
       <article class="ops-card">
         <div>
-          <div class="ops-card-tag">Major Outage Escalation</div>
+          <div class="ops-card-tag">P1 Outage Escalation</div>
           <h3 class="ops-card-heading">8-user Mumbai P1 cluster rule</h3>
           <p class="ops-prompt" id="p2">8 users in our Mumbai office hit ERR-VPN-408 within 20 minutes. What priority, SLA, and team apply?</p>
         </div>
@@ -439,25 +440,25 @@
   </script>
 
   <script>
-    window.wxOConfiguration = {
-      orchestrationID: "f0c35cbfe18842d3babf6c0381f744ba_7b69584b-3833-4623-9590-7ffe9b74d3d7",
-      hostURL: "https://au-syd.watson-orchestrate.cloud.ibm.com",
-      rootElementID: "root",
-      deploymentPlatform: "ibmcloud",
-      crn: "crn:v1:bluemix:public:watsonx-orchestrate:au-syd:a/f0c35cbfe18842d3babf6c0381f744ba:7b69584b-3833-4623-9590-7ffe9b74d3d7::",
-      chatOptions: {
-          agentId: "26f59133-4b25-49d3-ade5-bf8a551ac23c", 
-          agentEnvironmentId: "f127d016-f65c-4412-aa81-8971ca9cb9df",
-      }
-    };
-    setTimeout(function () {
-      const script = document.createElement('script');
-      script.src = `${window.wxOConfiguration.hostURL}/wxochat/wxoLoader.js?embed=true`;
-      script.addEventListener('load', function () {
-          wxoLoader.init();
-      });
-      document.head.appendChild(script);
-    }, 0);
+  window.wxOConfiguration = {
+    orchestrationID: "f0c35cbfe18842d3babf6c0381f744ba_7b69584b-3833-4623-9590-7ffe9b74d3d7",
+    hostURL: "https://au-syd.watson-orchestrate.cloud.ibm.com",
+    rootElementID: "root",
+    deploymentPlatform: "ibmcloud",
+    crn: "crn:v1:bluemix:public:watsonx-orchestrate:au-syd:a/f0c35cbfe18842d3babf6c0381f744ba:7b69584b-3833-4623-9590-7ffe9b74d3d7::",
+    chatOptions: {
+        agentId: "26f59133-4b25-49d3-ade5-bf8a551ac23c",
+        agentEnvironmentId: "f127d016-f65c-4412-aa81-8971ca9cb9df",
+    }
+  };
+  setTimeout(function () {
+    const script = document.createElement('script');
+    script.src = `${window.wxOConfiguration.hostURL}/wxochat/wxoLoader.js?embed=true`;
+    script.addEventListener('load', function () {
+        wxoLoader.init();
+    });
+    document.head.appendChild(script);
+  }, 0);
   </script>
 
 </body>
